@@ -147,9 +147,10 @@ export default function LoginForm() {
           {loading ? "Ingresando..." : "Ingresar"}
         </button>
 
-        <p className="text-center text-xs text-gray-400">
+        {/*<p className="text-center text-xs text-gray-400">
           Demo: DNI 12345678 / contraseña 123456
         </p>
+        */}
       </form>
     </div>
   );
