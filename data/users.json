@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "documentType": "DNI",
+    "documentNumber": "12345678",
+    "password": "123456",
+    "firstName": "Juan Carlos",
+    "shortName": "Juan C.",
+    "role": "admin"
+  },
+  {
+    "id": 2,
+    "documentType": "DNI",
+    "documentNumber": "87654321",
+    "password": "654321",
+    "firstName": "María Elena",
+    "shortName": "María E.",
+    "role": "receptionist"
+  }
+]

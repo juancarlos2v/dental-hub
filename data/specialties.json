@@ -1,0 +1,8 @@
+[
+  { "id": 1, "name": "Odontología General" },
+  { "id": 2, "name": "Ortodoncia" },
+  { "id": 3, "name": "Endodoncia" },
+  { "id": 4, "name": "Periodoncia" },
+  { "id": 5, "name": "Implantología" },
+  { "id": 6, "name": "Odontopediatría" }
+]

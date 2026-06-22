@@ -1,0 +1,29 @@
+{
+  "stats": {
+    "appointments": {
+      "total": 12000,
+      "confirmedPercent": 20
+    },
+    "patients": {
+      "total": 3450,
+      "newThisMonth": 128
+    }
+  },
+  "chartData": [
+    { "month": "Ener", "attended": 8200, "cancelled": 1800 },
+    { "month": "Febr", "attended": 9100, "cancelled": 1500 },
+    { "month": "Marz", "attended": 7800, "cancelled": 2100 },
+    { "month": "Abr", "attended": 9500, "cancelled": 1200 },
+    { "month": "May", "attended": 10200, "cancelled": 1400 },
+    { "month": "Jun", "attended": 8800, "cancelled": 1600 },
+    { "month": "Jul", "attended": 7500, "cancelled": 1900 },
+    { "month": "Agos", "attended": 6800, "cancelled": 2200 }
+  ],
+  "recentActivity": [
+    { "id": 1, "text": "Nueva cita agendada para Carlos Ramírez", "time": "Hace 10 min" },
+    { "id": 2, "text": "Cita confirmada - Laura Gómez", "time": "Hace 25 min" },
+    { "id": 3, "text": "Paciente registrado - Miguel Vargas", "time": "Hace 1 hora" },
+    { "id": 4, "text": "Cita cancelada - Andrés Morales", "time": "Hace 2 horas" },
+    { "id": 5, "text": "Recordatorio enviado a Sofía Díaz", "time": "Hace 3 horas" }
+  ]
+}
